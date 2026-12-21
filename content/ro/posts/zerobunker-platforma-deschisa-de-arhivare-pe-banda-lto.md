@@ -1,6 +1,6 @@
 ---
 title: "ZeroBunker: am făcut o platformă deschisă de arhivare pe bandă LTO"
-date: 2026-12-21T14:05:00+02:00
+date: 2026-12-21T13:55:00+02:00
 image: '/images/zerobunker-app.png'
 tags: ['zerobunker', 'lto', 'backup', 'open-source']
 ---
