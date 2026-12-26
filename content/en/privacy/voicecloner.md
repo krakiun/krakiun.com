@@ -42,6 +42,8 @@ Only when you start an export, turn on backup, generate with an AI voice or have
 
 After export, the copies on your computer or wherever you sent them, and the software you train with are under your control and are not covered by this policy.
 
+If you import a phrase list from a link, the app downloads only that file from the address you typed. That server sees the phone's IP address, as any website does. The app sends it nothing about you or your project.
+
 ## Backup to your own server
 
 Backup is optional and off until you add a server. You choose and control it: an S3-compatible storage space or an FTP server. We do not receive the files, the address or the password, and we have no access to them.

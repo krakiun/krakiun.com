@@ -42,6 +42,8 @@ Numai când pornești tu exportul, copia de rezervă, generarea cu o voce AI sau
 
 După export, copiile de pe calculator sau din locul ales de tine și programele cu care antrenezi modelul sunt sub controlul tău și nu intră sub această politică.
 
+Dacă imporți o listă de fraze dintr-un link, aplicația descarcă doar acel fișier de la adresa pe care ai scris-o. Serverul respectiv vede, ca orice site, adresa IP a telefonului. Aplicația nu îi trimite nimic despre tine sau despre proiect.
+
 ## Copia de rezervă pe serverul tău
 
 Este opțională și oprită până când adaugi un server. Îl alegi și îl controlezi tu: un spațiu compatibil S3 sau un server FTP. Noi nu primim fișierele, adresa sau parola și nu avem acces la ele.
