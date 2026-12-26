@@ -11,7 +11,7 @@ The Voice Cloner app for iPhone is provided by Craciun Florentin Simion, Romania
 
 ## In short
 
-We do not receive any data from you. The app has no account, server, ads, usage analytics or tracking. Your recordings and texts stay on your phone until you decide to send them, turn on backup to a server of your own, or generate clips with a voice provider you choose.
+We do not receive any data from you. The app has no account, server, ads, usage analytics or tracking. Your recordings and texts stay on your phone until you decide to send them, turn on backup to a server of your own, or generate clips or phrases with a provider you choose.
 
 ## What the app keeps on your phone
 
@@ -19,7 +19,7 @@ We do not receive any data from you. The app has no account, server, ads, usage 
 - the projects and phrase lists you create or import;
 - your settings, including your age public key if you add one;
 - if you use backup: the address of your server, the list of files sent there with their texts, and the password or secret key. The password is kept in the Keychain, on this phone only;
-- if you use generated voices: the provider's API key, also in the Keychain and on this phone only, your account's region, the last voice you chose, and which voice made each clip.
+- if you use generated voices or phrases: the provider's API key, also in the Keychain and on this phone only, your account's region, the last voice and model you chose, and which voice made each clip.
 
 The app never asks for or stores your age private key. Recordings kept in the app are left out of iCloud and computer backups.
 
@@ -34,7 +34,7 @@ You can withdraw a permission at any time in iOS Settings, under Voice Cloner.
 
 ## When data leaves your phone
 
-Only when you start an export, turn on backup or generate with an AI voice. On export:
+Only when you start an export, turn on backup, generate with an AI voice or have an AI model write phrases. On export:
 
 - **Over Wi-Fi:** your computer downloads the dataset directly from the phone after you enter the code shown on screen. The data does not pass through servers of ours. The connection inside your local network uses HTTP, which is not encrypted. Use a network you trust, or turn on age encryption.
 - **By cable:** the app puts a temporary copy of the dataset in a folder that is visible in Finder and in the Files app. It deletes the copy when you confirm that you have copied the folder or when you leave the export screen. If the app was closed in the meantime, it deletes the copy at the next launch.
@@ -55,10 +55,11 @@ If the server belongs to a company, such as a storage service, that company's ru
 
 ## Generated voices
 
-This is optional and off until you add an API key. You can generate clips with ElevenLabs, Microsoft Azure, Deepgram, Rime or Sarvam AI, through your own account with the provider. We do not receive the key, the texts or the clips.
+This is optional and off until you add an API key. You can generate clips with ElevenLabs, Microsoft Azure, Deepgram, Rime or Sarvam AI, through your own account with the provider. In the same way, you can ask a text model for new phrases: Claude (Anthropic) or OpenAI. We do not receive the key, the texts or the clips.
 
-- **What is sent:** the texts you generate, the voice and language you chose, and your API key, directly from the phone to the provider you chose, over HTTPS. Your recordings are not sent.
-- **When:** the app asks for your agreement before the first text is sent to a provider. Checking the key, listing voices and playing samples also connect to it. Like any online service, it can see your IP address.
+- **What is sent for a voice:** the texts you generate, the voice and language you chose, and your API key, directly from the phone to the provider you chose, over HTTPS. Your recordings are not sent.
+- **What is sent when you ask for new phrases:** the instructions for the model, with the project's language and the number of phrases, the topic you typed, a few phrases from the project and those just written, so that they are not repeated, and your API key, also directly to the provider you chose, over HTTPS. Your recordings are not sent.
+- **When:** the app asks for your agreement before the first text is sent to a provider. Checking the key, listing voices or models and playing samples also connect to it. Like any online service, it can see your IP address.
 - **Afterwards:** the provider processes the texts under its own privacy policy and bills you for the use. Some may keep the texts or use them for their services, so read their rules first.
 - **Deleting:** when you delete the key in the app, it is removed from the phone. You turn it off at the provider yourself, in your account.
 

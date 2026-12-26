@@ -11,7 +11,7 @@ Aplicația Voice Cloner pentru iPhone este oferită de Craciun Florentin Simion,
 
 ## Pe scurt
 
-Nu primim niciun fel de date de la tine. Aplicația nu are cont, server, reclame, statistici de utilizare sau urmărire. Înregistrările și textele rămân pe telefonul tău până când hotărăști tu să le trimiți, să pornești copia de rezervă pe un server al tău sau să generezi clipuri cu un furnizor de voci ales de tine.
+Nu primim niciun fel de date de la tine. Aplicația nu are cont, server, reclame, statistici de utilizare sau urmărire. Înregistrările și textele rămân pe telefonul tău până când hotărăști tu să le trimiți, să pornești copia de rezervă pe un server al tău sau să generezi clipuri ori fraze cu un furnizor ales de tine.
 
 ## Ce păstrează aplicația pe telefon
 
@@ -19,7 +19,7 @@ Nu primim niciun fel de date de la tine. Aplicația nu are cont, server, reclame
 - proiectele și listele de fraze pe care le creezi sau le imporți;
 - setările, inclusiv cheia ta publică age, dacă adaugi una;
 - dacă folosești copia de rezervă: adresa serverului tău, lista fișierelor trimise acolo cu textele lor și parola sau cheia secretă. Parola stă în Keychain, doar pe acest telefon;
-- dacă folosești voci generate: cheia API de la furnizor, tot în Keychain, doar pe acest telefon, regiunea contului, ultima voce aleasă și ce voce a făcut fiecare clip.
+- dacă folosești voci sau fraze generate: cheia API de la furnizor, tot în Keychain, doar pe acest telefon, regiunea contului, ultima voce și ultimul model alese și ce voce a făcut fiecare clip.
 
 Aplicația nu cere și nu păstrează cheia privată age. Înregistrările din aplicație nu intră în copiile de siguranță iCloud sau de pe calculator.
 
@@ -34,7 +34,7 @@ Poți retrage oricând o permisiune din Configurări iOS, la Voice Cloner.
 
 ## Când pleacă datele de pe telefon
 
-Numai când pornești tu exportul, copia de rezervă sau generarea cu o voce AI. La export:
+Numai când pornești tu exportul, copia de rezervă, generarea cu o voce AI sau scrierea de fraze cu un model AI. La export:
 
 - **Prin Wi-Fi:** calculatorul tău descarcă setul direct de pe telefon, după ce introduci codul de pe ecran. Datele nu trec prin serverele noastre. Legătura din rețeaua ta locală folosește HTTP, care nu este criptat. Folosește o rețea în care ai încredere sau pornește criptarea age.
 - **Prin cablu:** aplicația pune o copie temporară a setului într-un dosar vizibil în Finder și în aplicația Fișiere. O șterge când confirmi că ai copiat dosarul sau când ieși din ecranul de export. Dacă aplicația a fost închisă între timp, o șterge la următoarea pornire.
@@ -55,10 +55,11 @@ Dacă serverul aparține unei firme, de exemplu un serviciu de stocare, se aplic
 
 ## Voci generate
 
-Este opțional și oprit până când adaugi o cheie API. Poți genera clipuri cu ElevenLabs, Microsoft Azure, Deepgram, Rime sau Sarvam AI, prin contul tău de la furnizor. Noi nu primim cheia, textele sau clipurile.
+Este opțional și oprit până când adaugi o cheie API. Poți genera clipuri cu ElevenLabs, Microsoft Azure, Deepgram, Rime sau Sarvam AI, prin contul tău de la furnizor. La fel, poți cere fraze noi de la un model de text: Claude (Anthropic) sau OpenAI. Noi nu primim cheia, textele sau clipurile.
 
-- **Ce se trimite:** textele pe care le generezi, vocea și limba alese și cheia ta API, direct de pe telefon la furnizorul ales, prin HTTPS. Înregistrările tale nu se trimit.
-- **Când:** aplicația îți cere acordul înainte de primul text trimis la un furnizor. Verificarea cheii, lista de voci și mostrele înseamnă tot o legătură cu el. Ca orice serviciu online, vede și adresa ta IP.
+- **Ce se trimite pentru voce:** textele pe care le generezi, vocea și limba alese și cheia ta API, direct de pe telefon la furnizorul ales, prin HTTPS. Înregistrările tale nu se trimit.
+- **Ce se trimite când ceri fraze noi:** instrucțiunile pentru model, cu limba proiectului și numărul de fraze, tema scrisă de tine, câteva fraze din proiect și cele tocmai scrise, ca să nu se repete, și cheia ta API, tot direct la furnizorul ales, prin HTTPS. Înregistrările tale nu se trimit.
+- **Când:** aplicația îți cere acordul înainte de primul text trimis la un furnizor. Verificarea cheii, listele de voci și de modele și mostrele înseamnă tot o legătură cu el. Ca orice serviciu online, vede și adresa ta IP.
 - **Mai departe:** furnizorul prelucrează textele după politica lui de confidențialitate și îți facturează folosirea. Unii pot păstra textele sau le pot folosi pentru serviciile lor, așa că citește-le regulile înainte.
 - **Ștergere:** când ștergi cheia din aplicație, ea dispare de pe telefon. La furnizor o oprești tu, în contul tău.
 
